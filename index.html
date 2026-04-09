@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/index.css">
+    <script src="js/index.js"></script>
+    <title>Convertidor Unidades</title>
+</head>
+<body>
+    <section class="section-center">
+        <form class="content-convertidor">
+            <div class="content-input-uno"><input type="number" placeholder="Valor unidad entrada" id="input-entrada" oninput="onInput()"></div>
+            <div class="content-div-uno"><p>=</p></div>
+            <div class="content-input-dos"><input type="number" placeholder="Valor unidad salida" id="input-salida" readonly></div>
+            <div class="content-select-uno">
+                <select class="select" id="unidad-entrada" onchange="onInput()">
+                    <option value="kilometro">Kilometro</option>
+                    <option value="milla">Milla</option>
+                    <option value="pulgada">Pulgada</option>
+                    <option value="metro">Metro</option>
+                    <option value="centimetro">Centimetro</option>
+                    <option value="milimetro">Milimetro</option>
+                </select>
+            </div>
+
+            <div class="content-select-dos">
+                <select class="select" id="unidad-salida" onchange="onInput()">
+                    <option value="kilometro">Kilometro</option>
+                    <option value="milla">Milla</option>
+                    <option value="pulgada">Pulgada</option>
+                    <option value="metro">Metro</option>
+                    <option value="centimetro">Centimetro</option>
+                    <option value="milimetro">Milimetro</option>
+                </select>
+            </div>
+
+        </form>
+    </section>
+</body>
+</html>
